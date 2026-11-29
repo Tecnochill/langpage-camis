@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fleur de Biscuit — Cookies Artesanais por Taciane Raiol</title>
+  <meta name="description" content="Cookies artesanais feitos com amor por Taciane Raiol. 15 sabores únicos, ingredientes selecionados."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Lato:wght@300;400;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="top">
+  <div class="header__inner">
+    <div class="logo" onclick="window.scrollTo(0,0)">
+      <span class="logo__script">Fleur de</span>
+      <span class="logo__main">Biscuit</span>
+      <span class="logo__sub">por Taciane Raiol</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="#inicio" class="nav__link active" data-section="inicio">Início</a></li>
+        <li><a href="#sabores" class="nav__link" data-section="sabores">Sabores</a></li>
+        <li><a href="#sobre" class="nav__link" data-section="sobre">Nossa História</a></li>
+        <li><a href="#contato" class="nav__link" data-section="contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__petals">
+    <div class="petal p1"></div><div class="petal p2"></div>
+    <div class="petal p3"></div><div class="petal p4"></div><div class="petal p5"></div>
+  </div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">Feito com amor &amp; dedicação</p>
+    <h1 class="hero__title">Cookies que contam<br/><em>histórias doces</em></h1>
+    <p class="hero__desc">Cada cookie é uma pequena obra-prima, assado artesanalmente para despertar memórias afetivas e conquistar corações.</p>
+    <div class="hero__btns">
+      <a href="#sabores" class="btn btn--primary">Ver Sabores</a>
+      <a href="#contato" class="btn btn--outline">Fazer Pedido</a>
+    </div>
+  </div>
+  <div class="hero__visual">
+    <div class="cookie-circle">
+      <div class="cookie-circle__ring r1"></div>
+      <div class="cookie-circle__ring r2"></div>
+      <div class="cookie-circle__center"><div class="cookie-icon">🍪</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SABORES -->
+<section class="section section-alt" id="sabores">
+  <div class="container">
+    <div class="section__header">
+      <p class="section__eyebrow">Nossa Coleção</p>
+      <h2 class="section__title">Sabores que encantam</h2>
+      <p class="section__desc">15 receitas únicas criadas com ingredientes selecionados e muito carinho. Encontre o seu favorito.</p>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="classico">Clássicos</button>
+      <button class="filter-btn" data-filter="especial">Especiais</button>
+      <button class="filter-btn" data-filter="premium">Premium</button>
+      <button class="filter-btn" data-filter="sazonal">Sazonais</button>
+    </div>
+
+    <div class="cookies-grid">
+
+      <div class="cookie-card" data-category="classico">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9d5c5,#f4b8a0)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Clássico</span>
+          <h3>Manteiga &amp; Baunilha de Madagascar</h3>
+          <p>Manteiga europeia, baunilha real em fava e açúcar cristal crocante por cima. A essência do cookie perfeito.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 8,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="especial">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f7c5d8,#f0a0c0)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Especial</span>
+          <h3>Framboesa &amp; Chocolate Branco</h3>
+          <p>Framboesa liofilizada mesclada com chunks de chocolate branco belga. Delicadamente ácido e irresistível.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 11,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="premium">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#d5c8f9,#b8a8f0)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Premium</span>
+          <h3>Pistache &amp; Flor de Sal</h3>
+          <p>Pasta de pistache iraniano, flor de sal da Bretanha e gotas de chocolate amargo 70%. Requinte em cada mordida.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 14,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="especial">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#c5e8d5,#a0d4b8)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Especial</span>
+          <h3>Matcha Cerimônia &amp; Limão Siciliano</h3>
+          <p>Matcha de grau cerimônia japonês com raspas de limão siciliano fresco. Sofisticado e refrescante.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 12,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="classico">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9e8c5,#f0d090)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Clássico</span>
+          <h3>Caramelo Salgado &amp; Avelã</h3>
+          <p>Caramelo artesanal cremoso, pedaços de avelã torrada e sal marinho. Uma combinação que vicia.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 13,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="premium">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9c5c5,#f09090)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Premium</span>
+          <h3>Rosa &amp; Chocolate Ruby</h3>
+          <p>Pétalas de rosa comestíveis, chocolate Ruby Callebaut e extrato natural de rosas. Poesia em forma de cookie.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 16,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="classico">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#c8e8f9,#a0cef0)">
+          <div class="cookie-card__shape"></div><span class="cookie-card__badge-new">Novo</span>
+        </div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Clássico</span>
+          <h3>Chocolate Triplo</h3>
+          <p>Massa de cacau, gotas de chocolate ao leite, branco e amargo 70%. Para os verdadeiros apaixonados por chocolate.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 10,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="especial">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9d5f0,#f0b0e8)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Especial</span>
+          <h3>Lavanda &amp; Mel de Flores</h3>
+          <p>Lavanda provençal, mel silvestre artesanal e manteiga noisette. Delicado, floral e perfumado como um jardim.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 13,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="premium">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9eec5,#f0d870)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Premium</span>
+          <h3>Maracujá &amp; Cream Cheese</h3>
+          <p>Polpa de maracujá fresca, cream cheese Philadelphia e açúcar de confeiteiro. Tropical e cremoso ao mesmo tempo.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 14,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="especial">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#e8c5f9,#d0a0f0)">
+          <div class="cookie-card__shape"></div><span class="cookie-card__badge-new">Novo</span>
+        </div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Especial</span>
+          <h3>Mirtilo &amp; Mascarpone</h3>
+          <p>Mirtilos frescos caramelizados, queijo mascarpone italiano e raspas de limão taiti. Elegante e surpreendente.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 13,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="classico">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9cec5,#f4a898)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Clássico</span>
+          <h3>Canela &amp; Açúcar Mascavo</h3>
+          <p>Canela do Ceilão, açúcar mascavo artesanal e camada crocante de açúcar. Aconchegante como um abraço quentinho.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 9,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="premium">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#c5f9d5,#90f0a8)"><div class="cookie-card__shape"></div></div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Premium</span>
+          <h3>Cardamomo &amp; Laranja Sanguínea</h3>
+          <p>Cardamomo verde moído na hora, geleia de laranja sanguínea e chocolate branco aromatizado. Exótico e refinado.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 15,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="sazonal">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9e0b0,#f0c060)">
+          <div class="cookie-card__shape"></div><span class="cookie-card__badge-new">Sazonal</span>
+        </div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag tag--sazonal">Sazonal</span>
+          <h3>Abóbora Especiada &amp; Nozes</h3>
+          <p>Purê de abóbora assada, cravo, noz-moscada, gengibre e nozes caramelizadas. Sabor de outono em cada mordida.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 12,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="sazonal">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#c5d5f9,#a0b8f0)">
+          <div class="cookie-card__shape"></div><span class="cookie-card__badge-new">Sazonal</span>
+        </div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag tag--sazonal">Sazonal</span>
+          <h3>Coco &amp; Ameixa com Rum</h3>
+          <p>Coco ralado tostado, ameixas maceradas em rum artesanal e calda de açúcar demerara. Festa em cada mordida.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 14,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+      <div class="cookie-card" data-category="especial">
+        <div class="cookie-card__swatch" style="background:linear-gradient(135deg,#f9c5e0,#f090c0)">
+          <div class="cookie-card__shape"></div><span class="cookie-card__badge-new">Novo</span>
+        </div>
+        <div class="cookie-card__body">
+          <span class="cookie-card__tag">Especial</span>
+          <h3>Morango, Manjericão &amp; Pimenta Rosa</h3>
+          <p>Morango fresco, manjericão e pimenta rosa levemente moída. Ousado, aromático e completamente único.</p>
+          <div class="cookie-card__footer"><span class="price">R$ 13,00 / un.</span><a href="#contato" class="btn btn--sm btn--primary">Pedir</a></div>
+        </div>
+      </div>
+
+    </div><!-- /cookies-grid -->
+
+    <div class="caixa-promo">
+      <div class="caixa-promo__text">
+        <h3>Caixas Personalizadas</h3>
+        <p>Monte sua caixa com 6 ou 12 unidades, escolha os sabores e personalize a embalagem com uma mensagem especial. Perfeito para presentes e datas comemorativas.</p>
+        <a href="#contato" class="btn btn--primary">Montar Minha Caixa</a>
+      </div>
+      <div class="caixa-promo__img">
+        <div class="box-visual">
+          <div class="box-lid"></div>
+          <div class="box-body">
+            <div class="box-dot" style="background:#f9d5c5"></div>
+            <div class="box-dot" style="background:#f7c5d8"></div>
+            <div class="box-dot" style="background:#d5c8f9"></div>
+            <div class="box-dot" style="background:#c5e8d5"></div>
+            <div class="box-dot" style="background:#f9e8c5"></div>
+            <div class="box-dot" style="background:#f9c5c5"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section section-pale" id="sobre">
+  <div class="container">
+    <div class="sobre__grid">
+      <div class="sobre__visual">
+        <div class="sobre__frame">
+          <div class="sobre__frame-inner">
+            <div class="sobre__initials">TR</div>
+            <p class="sobre__role">Criadora &amp; Chef</p>
+          </div>
+        </div>
+        <div class="sobre__badge">✦ Feito com Amor ✦</div>
+      </div>
+      <div class="sobre__text">
+        <p class="section__eyebrow">Nossa História</p>
+        <h2 class="section__title" style="text-align:left">Uma paixão que virou <em>arte</em></h2>
+        <p>A Fleur de Biscuit nasceu da paixão de <strong>Taciane Raiol</strong> pela confeitaria artesanal. O que começou como um hobby nas tardes de domingo transformou-se em um ateliê de cookies únicos, onde cada receita carrega afeto e dedicação.</p>
+        <p>Cada ingrediente é cuidadosamente selecionado — chocolates belgas, especiarias importadas, frutas liofilizadas e flores comestíveis — para garantir que cada mordida seja uma experiência inesquecível.</p>
+        <p>Acreditamos que um bom cookie tem o poder de transformar um dia comum em algo especial. Por isso, assamos com cuidado, embalamos com carinho e entregamos com amor.</p>
+        <div class="sobre__stats">
+          <div class="stat"><span class="stat__num">500+</span><span class="stat__label">Clientes felizes</span></div>
+          <div class="stat"><span class="stat__num">15</span><span class="stat__label">Sabores únicos</span></div>
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label">Artesanal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section section-contact" id="contato">
+  <div class="container">
+    <div class="section__header">
+      <p class="section__eyebrow">Fale Conosco</p>
+      <h2 class="section__title">Faça seu pedido com carinho</h2>
+      <p class="section__desc">Escolha a melhor forma de nos contatar. Adoramos conversar sobre cookies!</p>
+    </div>
+
+    <div class="contact-tabs">
+      <button class="contact-tab active" data-contact="whatsapp">WhatsApp</button>
+      <button class="contact-tab" data-contact="email">E-mail</button>
+      <button class="contact-tab" data-contact="instagram">Instagram</button>
+    </div>
+
+    <div class="contact-panels">
+
+      <div class="contact-panel active" id="panel-whatsapp">
+        <div class="contact-panel__icon" style="background:#d4edda">
+          <svg viewBox="0 0 24 24" fill="#25D366" width="40" height="40"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <h3>Converse pelo WhatsApp</h3>
+        <p>Mande uma mensagem diretamente para a Taciane. Respondemos rapidinho!</p>
+        <a class="btn btn--primary btn--lg" href="https://wa.me/5545999252195?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20de%20cookies%20%F0%9F%8D%AA" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+        <p class="contact-info">📱 (45) 99925-2195</p>
+      </div>
+
+      <div class="contact-panel" id="panel-email">
+        <div class="contact-panel__icon" style="background:#fce4ec">
+          <svg viewBox="0 0 24 24" fill="#c2185b" width="40" height="40"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </div>
+        <h3>Envie um E-mail</h3>
+        <p>Para pedidos especiais, encomendas corporativas ou personalizações, entre em contato por e-mail.</p>
+        <form class="email-form" id="emailForm" onsubmit="handleForm(event)">
+          <div class="form-group"><label>Seu nome</label><input type="text" placeholder="Como posso te chamar?" required/></div>
+          <div class="form-group"><label>Seu e-mail</label><input type="email" placeholder="seu@email.com" required/></div>
+          <div class="form-group"><label>Mensagem</label><textarea placeholder="Conte sobre seu pedido, sabores desejados, quantidade..." rows="4" required></textarea></div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensagem</button>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none"><p>✨ Mensagem enviada! Em breve a Taciane entrará em contato.</p></div>
+      </div>
+
+      <div class="contact-panel" id="panel-instagram">
+        <div class="contact-panel__icon" style="background:#fce4ec">
+          <svg viewBox="0 0 24 24" width="40" height="40">
+            <defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#f09433"/>
+              <stop offset="50%" style="stop-color:#dc2743"/>
+              <stop offset="100%" style="stop-color:#bc1888"/>
+            </linearGradient></defs>
+            <path fill="url(#ig)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </div>
+        <h3>Siga no Instagram</h3>
+        <p>Veja as novidades, bastidores e inspirações do ateliê. Compartilhe seu amor pelos nossos cookies!</p>
+        <a class="btn btn--primary btn--lg" href="https://instagram.com/fleurdebiscuit" target="_blank" rel="noopener noreferrer">@fleurdebiscuit</a>
+        <p class="contact-note">Mande uma DM para encomendas e dúvidas 💌</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="logo logo--sm">
+      <span class="logo__script">Fleur de</span>
+      <span class="logo__main">Biscuit</span>
+    </div>
+    <p class="footer__tagline">Feito com amor por <strong>Taciane Raiol</strong></p>
+    <div class="footer__links">
+      <a href="https://wa.me/5545999252195" target="_blank" rel="noopener">WhatsApp</a>
+      <span>·</span>
+      <a href="https://instagram.com/fleurdebiscuit" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p class="footer__copy">© 2025 Fleur de Biscuit · Todos os direitos reservados</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
